@@ -45,3 +45,10 @@ ex) Create 포켓몬 dain.py
 ex) Update README.md
 
 <br/>
+
+### History
+|Cost|Dain|Doha|Inkyu|SeungYeon|HyukSoon|
+|-|-|-|-|-|-|
+|1000|||||
+|2000|||||
+|4000|||||
