@@ -46,7 +46,7 @@ ex) Update README.md
 
 <br/>
 
-### History
+### 📄 History
 |Cost|Dain|Doha|Inkyu|SeungYeon|HyukSoon|
 |-|-|-|-|-|-|
 |1000|||||
