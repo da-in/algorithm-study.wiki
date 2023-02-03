@@ -53,5 +53,5 @@ ex) Update README.md
 |Cost|Dain|Doha|Inkyu|SeungYeon|HyukSoon|
 |-|-|-|-|-|-|
 |1000||02-02|||
-|2000|||||
+|2000||02-03|||
 |4000|||||
