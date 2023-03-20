@@ -50,7 +50,7 @@ ex) Update README.md
 <br/>
 
 ### 📄 History
-|Cost|Dain|Doha|Inkyu|SeungYeon|HyukSoon|Jamin|
+|Cost|Dain|Doha|KyuHyun|SeungYeon|HyukSoon|Jamin|
 |-|-|-|-|-|-|-|
 |1000||02-02||02-24|03-21||
 |2000||02-03|||||
