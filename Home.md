@@ -58,5 +58,5 @@ ex) Update README.md
 |Cost|Dain|Doha|KyuHyun|SeungYeon|HyukSoon|Jamin|Jiwon|
 |-|-|-|-|-|-|-|-|
 |1000|03-30|02-02||02-24|03-21|||
-|2000||02-03||||||
+|2000||02-03|||04-28|||
 |4000||||||||
